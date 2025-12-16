@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProfilUzytkownika.MainPage">
+
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,5"
+            Spacing="30">
+
+            <Frame 
+                BorderColor="black"  
+                WidthRequest="150" 
+                HeightRequest="150"   
+                HorizontalOptions="Start" 
+                Padding="0,0,0,0" 
+                CornerRadius="100" >
+                <Image
+                    Source="dotnet_bot.png"
+                    HeightRequest="150"    
+                    WidthRequest="150"
+                    HorizontalOptions="Start" />
+            </Frame>
+
+            <VerticalStackLayout
+                Padding="10"
+                Spacing="5">
+
+                <Label
+                    Text="Dane osobowe"
+                    Style="{StaticResource SubHeadline}"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Start"/>
+
+                <Label Text="Imię" HorizontalOptions="Start"/>
+                <Entry x:Name="Imie"/>
+
+                <Label Text="Nazwisko" HorizontalOptions="Start"/>
+                <Entry x:Name="Nazwisko"/>
+
+                <Label Text="E-mail" HorizontalOptions="Start"/>
+                <Entry x:Name="Email"/>
+
+                <Label Text="Telefon" HorizontalOptions="Start"/>
+                <Entry x:Name="Telefon"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout
+                Padding="10"
+                Spacing="5">
+                <Label
+                    Text="Ustawienia"
+                    Style="{StaticResource SubHeadline}"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Start"/>
+
+                <Label Text="Powiadomienia e-mail" HorizontalOptions="Start"/>
+                <Switch HorizontalOptions="Start" x:Name="PowiadomieniaEmail"/>
+
+                <Label Text="Powiadomienia push" HorizontalOptions="Start"/>
+                <Switch HorizontalOptions="Start" x:Name="PowiadomieniaPush"/>
+
+                <Label Text="Tryb ciemny" HorizontalOptions="Start"/>
+                <Switch HorizontalOptions="Start" x:Name="TrybCiemny"/>
+            </VerticalStackLayout>
+
+            <HorizontalStackLayout
+                Spacing="10">
+                <Button
+                    x:Name="Zapisz"
+                    Text="Zapisz zmiany" />
+
+                <Button
+                    x:Name="Anuluj"
+                    Text="Anuluj"
+                    BorderColor="{DynamicResource Primary}"
+                    BorderWidth="2">
+                    <Button.BackgroundColor>
+                        transparent
+                    </Button.BackgroundColor>
+                    <Button.TextColor>
+                        black
+                    </Button.TextColor>
+                </Button>
+            </HorizontalStackLayout>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
